@@ -5,7 +5,8 @@ General Things to Do
 
 Formatting for latex
 * Replace em-dashes with with three standard dashes `---`
-* make sure citations in-text are in this format:\\cite{citation_tag}
+* make sure citations in-text are in this format:\\cite{citation_tag}  
+
 General style guidelines
 * Spell out 'Pennsylvania' as 'PA' means _Protected Area_ in the conservation literature.
 * Spell out 'Route' instead of 'Rt.'
