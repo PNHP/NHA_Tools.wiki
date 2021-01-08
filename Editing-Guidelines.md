@@ -5,7 +5,8 @@ General Things to Do
 
 Formatting for latex
 * Replace em-dashes with with three standard dashes `---`
-* make sure citations in-text are in this format:\\cite{citation_tag}  
+* make sure citations in-text are in this format:\parencitecite{citation_tag}  
+* escape out any % signs in the text. So if a line reads "80% grassland habitat", it should be changed to "80\% grassland habitat"
 
 General style guidelines
 * Spell out 'Pennsylvania' as 'PA' means _Protected Area_ in the conservation literature.
